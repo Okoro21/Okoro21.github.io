@@ -1,3 +1,9 @@
+---
+layout: page
+title: Normal Distribution
+permalink: /notes/reinforcement-learning/probability/normal-distribution/
+---
+
 # Overview 
 
 - Normal distributions are also referred to as Gaussian, and bell distributions 

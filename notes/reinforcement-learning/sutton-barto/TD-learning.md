@@ -1,3 +1,8 @@
+---
+layout: page
+title: Temporal-Difference Learning
+permalink: /notes/reinforcement-learning/sutton-barto/td-learning/
+---
 
 - TD learning is a combination of MC ideas and dynamic programming ideas
 
@@ -69,3 +74,9 @@ C: If the value of all states V does not change during the episode, then the MC 
 
 Q: What is the problem behind maximization bias?  
 Q: How does double learning solve the problem of maximization bias?  
+---
+layout: page
+title: Temporal-Difference Learning
+permalink: /notes/reinforcement-learning/sutton-barto/td-learning/
+---
+

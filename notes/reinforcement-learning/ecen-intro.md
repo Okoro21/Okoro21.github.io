@@ -1,3 +1,9 @@
+---
+layout: page
+title: ECEN Introduction
+permalink: /notes/reinforcement-learning/ecen-intro/
+---
+
 # Overview 
 
 ## Learning Types(Slide 1) 

@@ -1,3 +1,9 @@
+---
+layout: page
+title: Expectation
+permalink: /notes/reinforcement-learning/probability/expectation/
+---
+
 # Overview 
 
 - Expectation, expected value and mean of a random variable 

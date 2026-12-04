@@ -1,3 +1,9 @@
+---
+layout: page
+title: ECEN Lecture 3
+permalink: /notes/reinforcement-learning/ecen-lecture-3/
+---
+
 ## Overview 
 
 - An agent can be seen as a closed loop RL system 

@@ -1,3 +1,8 @@
+---
+layout: page
+title: Monte Carlo Methods
+permalink: /notes/reinforcement-learning/sutton-barto/monte-carlo-methods/
+---
 
 ## 5.10 Summary 
 
@@ -20,3 +25,9 @@ A(Incomplete): Sample "methods" are methods that estimate value functions by way
 
 Q: What does it mean for a markov decision process to be fully observed?  
 Q: 
+---
+layout: page
+title: Monte Carlo Methods
+permalink: /notes/reinforcement-learning/sutton-barto/monte-carlo-methods/
+---
+

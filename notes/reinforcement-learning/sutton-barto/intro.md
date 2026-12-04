@@ -1,3 +1,8 @@
+---
+layout: page
+title: Sutton and Barto Introduction
+permalink: /notes/reinforcement-learning/sutton-barto/introduction/
+---
 
 # Chapter 1 
 
@@ -263,3 +268,9 @@ Q: Is there a way to quantify the uncertainty of our estimates?
 ## Resources/Links 
 
 A video that describes the difference between the epsilon-greedy and UCB action selection strategies: https://www.youtube.com/watch?v=8CquWcViBfg&t=99s
+---
+layout: page
+title: Sutton and Barto Introduction
+permalink: /notes/reinforcement-learning/sutton-barto/introduction/
+---
+

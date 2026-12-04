@@ -1,3 +1,9 @@
+---
+layout: page
+title: Monte Carlo
+permalink: /notes/reinforcement-learning/monte-carlo/
+---
+
 # Overview 
 
 - This page is an effort to consolidate my knowledge of the monte-carlo learning process 

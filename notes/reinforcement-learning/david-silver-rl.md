@@ -1,3 +1,9 @@
+---
+layout: page
+title: David Silver Reinforcement Learning
+permalink: /notes/reinforcement-learning/david-silver/
+---
+
 # Overview 
 
 - This markdown file contains notes on David Silver's RL lecture series 

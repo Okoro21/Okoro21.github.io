@@ -1,3 +1,9 @@
+---
+layout: page
+title: Value-Function Approximation
+permalink: /notes/reinforcement-learning/sutton-barto/value-function-approximation/
+---
+
 # Overview 
 
 - At some point tabular methods break down when the state space is large 

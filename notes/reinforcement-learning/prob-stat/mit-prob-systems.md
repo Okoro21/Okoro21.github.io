@@ -1,3 +1,9 @@
+---
+layout: page
+title: MIT Probability Systems
+permalink: /notes/reinforcement-learning/probability/mit-probability-systems/
+---
+
 # Overview 
 
 - These notes cover the content in MIT 6.041 Probabilistic Systems and Analysis 

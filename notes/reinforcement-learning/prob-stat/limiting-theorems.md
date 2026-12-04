@@ -1,3 +1,8 @@
+---
+layout: page
+title: Limiting Theorems
+permalink: /notes/reinforcement-learning/probability/limiting-theorems/
+---
 
 # Overview 
 
@@ -18,3 +23,9 @@ Random Variable: Is a variable that has an uncertain value. The value is determi
 chebychev inequality 
 
 Markov's inequality 
+---
+layout: page
+title: Limiting Theorems
+permalink: /notes/reinforcement-learning/probability/limiting-theorems/
+---
+
