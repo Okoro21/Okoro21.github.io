@@ -2,6 +2,7 @@
 layout: page
 title: Sutton and Barto Introduction
 permalink: /notes/reinforcement-learning/sutton-barto/introduction/
+math: true
 ---
 
 # Chapter 1 
@@ -44,7 +45,7 @@ The reward signal is the primary basis for altering the policy
 
 - temporal difference allows the value of a previous state to get updated given the value of the next state
 
-    - If V(S) has a low value given its subsequent state $V(S_{t+1 )$, temporal difference will enable the value $V(S_t)$ to get updated
+    - If $V(S)$ has a low value given its subsequent state $V(S_{t+1})$, temporal difference will enable the value $V(S_t)$ to get updated
 
 
 ## 1.6 Summary 
@@ -76,8 +77,9 @@ There are methods for balancing exploration and exploitation in the k-armed band
 
 - A greedy action selection strategy would follow 
 
-$A_t = \text{argmax Q_t(a)},$
-
+$$
+A_t = \text{argmax}_a Q_t(a)
+$$
 - Greedy action selection always exploits current knowledge to maximize reward 
 
 ## 2.3 The 10-armed Testbed 
@@ -98,11 +100,11 @@ $A_t = \text{argmax Q_t(a)},$
     
 ## 2.6 Optimistic Initial Values 
 
-- Care needs to be taken to select the initial action-value estimates Q_1(a). 
+- Care needs to be taken to select the initial action-value estimates $Q_1(a)$ 
 
     - Insofar the methods to compute expected value for an action are biased by their initial estimates  
 
-- Setting the initial value Q_1(a) of an action to a value far above its reward distribution is called an optimistic initial value 
+- Setting the initial value $Q_1(a)$ of an action to a value far above its reward distribution is called an optimistic initial value 
 
     - Optimistic initial values promote exploration since the reward distribution yields a value much smaller than the optimistic initial value 
 
@@ -172,7 +174,7 @@ $A_t = \text{argmax Q_t(a)},$
 
 - $v_{\pi}(s)$ is the state value function for following a specific policy 
 
-- $q_{\pi}(a|s)$ is the action-state value function for policy $\pi$ 
+- $q_{\pi}(a \vert s)$ is the action-state value function for policy $\pi$ 
 
 - Back-up operations transfer value information back to a state from it successor states 
 
@@ -266,8 +268,8 @@ Q: What are non-stationary problems in RL?
 Q: Is there a way to quantify the uncertainty of our estimates?
 
 ## Resources/Links 
-
 A video that describes the difference between the epsilon-greedy and UCB action selection strategies: https://www.youtube.com/watch?v=8CquWcViBfg&t=99s
+
 ---
 layout: page
 title: Sutton and Barto Introduction

@@ -2,6 +2,7 @@
 layout: page
 title: MIT Probability Systems
 permalink: /notes/reinforcement-learning/probability/mit-probability-systems/
+math: true
 ---
 
 # Overview 

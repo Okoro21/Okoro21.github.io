@@ -2,6 +2,7 @@
 layout: page
 title: Expectation
 permalink: /notes/reinforcement-learning/probability/expectation/
+math: true
 ---
 
 # Overview 

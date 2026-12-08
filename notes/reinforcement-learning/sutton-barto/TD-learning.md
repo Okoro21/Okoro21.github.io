@@ -2,6 +2,7 @@
 layout: page
 title: Temporal-Difference Learning
 permalink: /notes/reinforcement-learning/sutton-barto/td-learning/
+math: true
 ---
 
 - TD learning is a combination of MC ideas and dynamic programming ideas

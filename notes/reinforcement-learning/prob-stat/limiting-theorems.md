@@ -2,6 +2,7 @@
 layout: page
 title: Limiting Theorems
 permalink: /notes/reinforcement-learning/probability/limiting-theorems/
+math: true
 ---
 
 # Overview 

@@ -2,6 +2,7 @@
 layout: page
 title: David Silver Reinforcement Learning
 permalink: /notes/reinforcement-learning/david-silver/
+math: true
 ---
 
 # Overview 

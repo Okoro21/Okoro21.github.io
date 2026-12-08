@@ -2,6 +2,7 @@
 layout: page
 title: Monte Carlo Methods
 permalink: /notes/reinforcement-learning/sutton-barto/monte-carlo-methods/
+math: true
 ---
 
 ## 5.10 Summary 

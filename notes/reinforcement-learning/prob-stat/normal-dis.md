@@ -2,6 +2,7 @@
 layout: page
 title: Normal Distribution
 permalink: /notes/reinforcement-learning/probability/normal-distribution/
+math: true
 ---
 
 # Overview 

@@ -2,6 +2,7 @@
 layout: page
 title: ECEN Lecture 2
 permalink: /notes/reinforcement-learning/ecen-lecture-2/
+math: true
 ---
 
 # Overview 
