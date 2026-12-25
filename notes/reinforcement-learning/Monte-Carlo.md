@@ -4,7 +4,7 @@ title: Monte Carlo
 permalink: /notes/reinforcement-learning/monte-carlo/
 math: true
 ---
-Monte Carlo Methods is one method that enables an agent to learn from interacting with its environment
+Monte Carlo Methods are a set of techniques that enables an agent to learn from interacting with its environment. Monte carlo methods are characterized as model free methods, since they enable an agent to learn without having full knowledge of the transitions and reward distributions. 
 
 ## Monte Carlo Prediction 
 
@@ -15,16 +15,42 @@ V_{\pi}(S) = \frac{1}{N(S)} \Sigma_{i = 0}^{N} G_i
 
 \space \\ \space \\  
 
-N(S): \text{The number of times state s has been visited (counter)}
+N(S): \text{Is a counter that keeps track of the number of times state s has been visited} 
 $$
-
-for some policy be computing  are built via the agents experience interacting with its environment 
 
 In interacting with the agent's environment, the agent updates it value function estimates after completing an episode.
 
 The back-up diagram for MC can be represented with:
 
 ![Monte Carlo backup diagram from a single episode](../../assets/img/monte-carlo/mc-back-diagram.png)
+
+
+One of the primary goals of MC methods are to determine $q_\*$ Using MC methods we cannot determine a policy by only using value estimates.   
+
+## First Visit MC Policy Eval 
+
+We only consider the return $G_t$ from the first visit to that state in the episode 
+
+**Algorithm: First Visit MC Policy Evaluation $V \approx v_{pi}$**
+
+$$
+\begin{aligned}
+&\text{Input: A policy } \pi \text{ to be evaluated} \\
+&\quad \text{Initialize:} \\
+&\quad \quad V(s) \in \mathbb{R} \text{, arbitrarily, for all} \space s \in S \\
+&\quad \quad \text{Return(s)} \leftarrow \text{An empty list, for all} \space s \in S \\
+&\quad \text{Loop forever (for each episode)} \\
+&\quad \quad \text{Generate an episode following} \space \pi \text{:} \\
+&\quad \quad \quad S_0, A_0, S_1, R_1, A_1, R_2, ..., S_{T-1}, A_{T-1}, R_T \\
+&\quad \quad G_T \leftarrow 0 \\
+&\quad \quad \text{Loop for each episode, t=T-1, T-2, ..., 0 }\\
+&\quad \quad \quad G \leftarrow \gamma G + R_{t+1}\\
+&\quad \quad \quad \text{Unless} \space S_t \space \text{appears in} \space S_0, S_1, ..., S_{t-1} \\
+&\quad \quad \quad \quad  \text{Append} \space G \space \text{to Return} (S_t) \\
+&\quad \quad \quad \quad  V(S_t) \leftarrow \text{Average(Return} (S_t)) \\
+
+\end{aligned}
+$$
 
 
 ## Greedy In The limit exploration (GLIE)
